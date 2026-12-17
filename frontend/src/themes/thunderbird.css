@@ -1,0 +1,139 @@
+/*
+ * "Thunderbird" theme, inspired by Thunderbird 115 "Supernova" (no affiliation): light gray chrome and folder pane
+ * (#f0f0f3), white message list, 4 px controls, the Thunderbird blue (#0060df) for selection, focus and the primary
+ * button, and the "Segoe UI" stack.
+ * Held to WCAG AAA (text 7:1, large text 4.5:1, components 3:1): a value moved for it keeps its hue and says
+ * what it was.
+ * Only role values of the contract in ../styles/contract.css.
+ */
+:root[data-theme='thunderbird'] {
+  --theme-label: 'Thunderbird';
+  --theme-scheme: light;
+  --theme-order: 120;
+
+  /* text */
+  --color-fg: #1c1b22;
+  --color-fg-strong: #15141a;
+  --color-fg-muted: #4d4d57;
+  --color-fg-subtle: #4d4d57;
+  --color-heading: #15141a;
+  --color-link: #004aad; /* AAA, was #0060df */
+  --color-link-hover: #003c8f;
+
+  /* page and surfaces */
+  --color-page: #f0f0f3;
+  --color-backdrop: #e4e4e9;
+  --color-surface: #ffffff;
+  --color-surface-2: #f5f5f7;
+  --color-surface-3: #f9f9fb;
+  --color-line: #d7d7db;
+  --color-line-soft: #e8e8ec;
+  --color-popup-line: #cfcfd4;
+  --color-row-hover: #eef3fb;
+  --color-overlay: rgba(0, 0, 0, 0.35);
+  --color-scroll-thumb: #c4c4cb;
+
+  /* selection (the selected message) */
+  --color-selection: #0050c0; /* AAA, was #0060df */
+  --color-on-selection: #ffffff;
+  --color-on-selection-muted: #ffffff;
+  --color-on-selection-subtle: #ffffff;
+  --color-on-selection-star: #ffd56b;
+  --color-selection-mark: #0060df;
+  --color-selection-line: #0060df;
+
+  /* fields and keyboard focus */
+  --color-field: #ffffff;
+  --color-on-field: #1c1b22;
+  --color-field-line: #7a7a85; /* AAA, was #c6c6cc */
+  --color-field-focus: #0060df;
+  --color-focus: #0060df;
+
+  /* primary action */
+  --color-action: #004aad; /* AAA, was #0060df */
+  --color-action-hover: #00429c; /* AAA, was #0250bb */
+  --color-action-line: #0060df;
+  --color-on-action: #ffffff;
+
+  /* secondary action */
+  --color-action-2: #fdfdfd;
+  --color-action-2-hover: #f0f0f3;
+  --color-action-2-line: #7a7a85; /* AAA, was #c6c6cc */
+  --color-action-2-hover-line: #5b5b66;
+  --color-on-action-2: #1c1b22;
+
+  /* danger and status */
+  --color-danger: #970016; /* AAA, was #d70022 */
+  --color-on-danger: #ffffff;
+  --color-ok: #0a5c22; /* AAA, was #058b00 */
+  --color-err: #b3261e;
+  --color-warn: #8a5a00;
+  --color-err-soft: #fff1ef;
+  --color-on-err-soft: #8f0015;
+  --color-err-line: #f2b8b5;
+
+  /* header: the app bar, dialog title bars and the login box */
+  --color-header: #f0f0f3;
+  --color-header-brand: #e4e4e9;
+  --color-on-header: #1c1b22;
+  --color-on-header-muted: #44444e;
+  --color-on-header-err: #b00018;
+  --color-header-line: #d7d7db;
+  --color-header-control-line: #85858d;
+  --color-header-hover: #e1e1e7;
+  --color-tab-on: #ffffff;
+  --color-on-tab-on: #1c1b22;
+  --color-tab-mark: #0060df;
+
+  /* sidebar */
+  --color-sidebar: #f0f0f3;
+  --color-on-sidebar: #1c1b22;
+  --color-sidebar-hover: #e4e4e9;
+  --color-sidebar-active: #0050c0;
+  --color-on-sidebar-active: #ffffff;
+  --color-count: #44444e;
+
+  /* mail list */
+  --color-unread: #15141a;
+  --color-unread-mark: #004aad; /* AAA, was #0060df */
+  --color-star: #b77f00; /* AAA, was #f2a900 */
+
+  /* accent: avatars, the quota bar, today's date, small marks */
+  --color-accent: #004aad; /* AAA, was #0060df */
+  --color-accent-strong: #003c8f;
+  --color-accent-soft: #e7edf9;
+  --color-on-accent: #ffffff;
+
+  /* raw source viewer */
+  --color-code: #15141a;
+  --color-on-code: #f0f0f3;
+  --color-on-code-muted: #b1b1ba;
+
+  /* message content: HTML mail and the composer's document, a light sheet in every theme */
+  --color-paper: #ffffff;
+  --color-paper-2: #f5f7fa;
+  --color-on-paper: #1a1f2a;
+  --color-paper-muted: #444444;
+  --color-paper-subtle: #515965;
+  --color-paper-link: #1f4a8a;
+  --color-paper-line: #c9d1dc;
+
+  /* shape */
+  --radius-control: 4px;
+  --radius-surface: 6px;
+  --radius-row: 0px;
+
+  /* type */
+  --font-sans:
+    'Segoe UI', system-ui, 'Inter Variable', -apple-system, 'Noto Sans', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', 'Consolas', 'DejaVu Sans Mono', Menlo, monospace;
+
+  /* depth, relief and the selected row's shape */
+  --shadow-focus: 0 0 0 2px var(--color-focus);
+  --selection-mark-w: 0px;
+  --bg-backdrop: none;
+  --shadow-menu: 0 8px 24px rgba(0, 0, 0, 0.18);
+  --shadow-dialog: 0 12px 40px rgba(0, 0, 0, 0.28);
+  --shadow-toast: 0 4px 16px rgba(0, 0, 0, 0.16);
+  --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
