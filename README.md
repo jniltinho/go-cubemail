@@ -19,7 +19,7 @@ IMAP and SMTP server you already run, and your messages never leave it.
 - **Keep your mail server.** Works with any IMAP/SMTP server; nothing to migrate, no second copy of the mail.
 - **One binary.** The interface is compiled into the Go executable: no PHP, no Node.js, no separate web server.
 - **Syncs with every device.** Built-in CalDAV, CardDAV and Exchange ActiveSync for calendars and contacts.
-- **A look for everyone.** Eleven themes, all at WCAG AAA contrast; each user picks their own.
+- **A look for everyone.** Thirteen themes, all at WCAG AAA contrast; each user picks their own.
 - **Private by design.** Mail stays on your server; the database holds only contacts, calendars and settings.
 - **Free and open.** MIT licensed, with a documented REST API.
 
@@ -50,12 +50,12 @@ Open http://localhost:8080 and sign in with a mailbox of that server.
 Building from source, environment variables, MariaDB/PostgreSQL, systemd and upgrading are covered in the
 [installation guide](DOCUMENTS/README.md#installation).
 
-## Eleven themes, one click
+## Thirteen themes, one click
 
 Each user chooses a theme in **Settings → Appearance**; it applies at once and follows them to any browser. The
 administrator sets the default.
 
-![The eleven themes](DOCUMENTS/screenshots/themes.jpg)
+![The thirteen themes](DOCUMENTS/screenshots/themes.jpg)
 
 Every theme is held to **WCAG AAA** contrast by automated tests, and adding one is a single command and a single CSS
 file. See the [Themes guide](DOCUMENTS/docs/THEMES.md) and the [full-size screenshots](DOCUMENTS/screenshots/themes).

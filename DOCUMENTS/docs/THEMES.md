@@ -1,9 +1,9 @@
 # Themes
 
-The webmail ships with eleven themes. Each user picks one in **Settings → Appearance**; the choice is saved to the
+The webmail ships with thirteen themes. Each user picks one in **Settings → Appearance**; the choice is saved to the
 account, so it follows the user to other browsers. The administrator sets the default with `ui.theme`.
 
-![The eleven themes](../screenshots/themes.jpg)
+![The thirteen themes](../screenshots/themes.jpg)
 
 Full-size screenshots, one per theme, are in [`DOCUMENTS/screenshots/themes`](../screenshots/themes).
 
@@ -20,12 +20,14 @@ Full-size screenshots, one per theme, are in [`DOCUMENTS/screenshots/themes`](..
 | High contrast (dark) | `high-contrast` | dark | accessibility: black, white and one yellow accent, 3 px focus ring |
 | Windows XP | `windows-xp` | light | the Luna blue style: gradient title bars, Start-green action, XP push buttons, drawn at XP's small size |
 | Windows 98 | `windows-98` | light | the classic gray desktop: navy title bars, raised 3D buttons, sunken fields, teal login backdrop |
+| Thunderbird | `thunderbird` | light | inspired by Thunderbird 115 "Supernova": light gray chrome and folder pane, white message list, Thunderbird blue, 4 px corners |
+| Thunderbird (dark) | `thunderbird-dark` | dark | the same on dark gray surfaces (#1c1b22, #2b2a33) with the lighter Thunderbird blue |
 
 **Every theme meets WCAG AAA**: normal text 7:1, large text 4.5:1 and interface components 3:1, in every pairing
 listed in `frontend/src/themes/contrast.json`. A reference color that fell short was moved in lightness only; the
 theme file says what it was.
 
-Outlook, Apple Mail, Windows XP and Windows 98 are "inspired by" looks with **no affiliation** to Microsoft or Apple: they use
+Outlook, Apple Mail, Thunderbird, Windows XP and Windows 98 are "inspired by" looks with **no affiliation** to Microsoft, Apple or MZLA: they use
 public system colors only. No logo, icon or font of those products is used, and the application keeps its own
 brand mark in every theme.
 

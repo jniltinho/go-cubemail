@@ -16,4 +16,6 @@ var registry = []Theme{
 	{ID: "high-contrast", Label: "High contrast (dark)", Scheme: "dark"},
 	{ID: "windows-xp", Label: "Windows XP", Scheme: "light"},
 	{ID: "windows-98", Label: "Windows 98", Scheme: "light"},
+	{ID: "thunderbird", Label: "Thunderbird", Scheme: "light"},
+	{ID: "thunderbird-dark", Label: "Thunderbird (dark)", Scheme: "dark"},
 }
